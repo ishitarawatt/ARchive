@@ -12,11 +12,11 @@
 ![C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=csharp&logoColor=white)
 ![License](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)
 
-[**▶ Watch the demo**](DEMO_LINK)
-
 </div>
 
 ---
+
+> **What is in this repository:** the files of the built Android app and the screenshots below. The web and Unity source code is not published here yet.
 
 ## 📖 Overview
 
